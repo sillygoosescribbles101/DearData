@@ -8,7 +8,7 @@ int maxStrokes = 1;
 float maxDuration = 1;
 
 void setup() {
-  size(800, 650);
+  size(800, 800);
 
   // Load your CSV file
  data = loadTable("mydata.csv", "header");
@@ -89,7 +89,7 @@ void draw() {
 
     // Position each session
     float x = 100;
-    float y = 35 + i * 10.5;
+    float y = 10 + i * 9;
 
     // Draw jittering line
     stroke(s.mediumColour);
